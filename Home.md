@@ -1,4 +1,4 @@
-E* NV=development
+* ENV=development
 * ACCESS_TOKEN_SECRET=abcdefg12345hijklmn
 * REFRESH_TOKEN_SECRET=abcdefg12345hijklmn67890opqrstuvwxyz
 * SERVER_ENDPOINT=7000
