@@ -1,7 +1,7 @@
 * ENV=development
 * ACCESS_TOKEN_SECRET=abcdefg12345hijklmn
 * REFRESH_TOKEN_SECRET=abcdefg12345hijklmn67890opqrstuvwxyz
-* SERVER_ENDPOINT=7000
+* SERVER_ENDPOINT=localhost:7000
 * SERVER_READ_TIMEOUT=1
 * SERVER_WRITE_TIMEOUT=1
 * GOOGLE_CID=54035256948-k0gvji5reccie7u8cmmq51845ak2k24c.apps.googleusercontent.com
