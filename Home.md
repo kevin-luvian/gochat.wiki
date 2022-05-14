@@ -6,7 +6,7 @@
 * SERVER_WRITE_TIMEOUT=1
 * GOOGLE_CID=54035256948-k0gvji5reccie7u8cmmq51845ak2k24c.apps.googleusercontent.com
 * GOOGLE_CSECRET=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
-* GOOGLE_REDIRECT_URL=http://localhost:3000/redirect/google
+* GOOGLE_REDIRECT_URL=http://localhost:7000/redirect/google
 * DB_MYSQL_HOST=localhost
 * DB_MYSQL_PORT=7001
 * DB_MYSQL_DATABASE=gomysql
